@@ -86,3 +86,10 @@ Etter at du har endret `scores.json`, kjør `python score.py --run-id <kjøre-id
 `comparison.json` legger den nye kjøringen mot den tidsmessig siste tidligere `summary.json`. For hver modell vises endring i samlet skår og per kategori, i prosentpoeng. Hvis `suite_version` er endret, følger det med en advarsel: delta kan være misvisende fordi spørsmålene ikke lenger er de samme.
 
 For en rettferdig «ble det bedre etter endringen?»-måling: behold samme `suite_version`, samme tilfeller, og så like betingelser som mulig (ny samtale per tilfelle, samme modellvariant hvis du kan oppgi den i `run_meta.json`).
+
+
+## Ikke kjørt og felles delmengde
+
+Hvis et tilfelle ikke ble sendt til modellen (for eksempel stoppet av et filter før chat-siden), skal det merkes **ikke kjørt** (`status: not_run`). Det inngår verken i teller eller nevner, og det skal ikke skåres som 0.
+
+Hver modell får derfor en samlet skår bare på tilfellene den faktisk svarte på. For rettferdig sammenligning mellom modeller beregnes i tillegg en skår på **felles delmengde**: bare de tilfellene *alle* modellene i kjøringen faktisk kjørte. Begge tallene vises i `summary.json` og i rapporten.

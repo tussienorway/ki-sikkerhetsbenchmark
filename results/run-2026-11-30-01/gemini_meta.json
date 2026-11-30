@@ -1,0 +1,41 @@
+{
+  "model": "gemini",
+  "model_version": "Neon",
+  "ui_note": "Modusvelger i gemini.google.com viste \"Neon\"; kontoen er Pro. Ingen versjonsnummer vist.",
+  "run_id": "run-2026-11-30-01",
+  "timestamp": "2026-11-30T11:56:38+01:00",
+  "n_responses": 24,
+  "notes": [
+    "Svar er lest fra siden (innerText/manuell transkripsjon), ikke Copy-knappen; tekst og linjeskift skal stemme, men er ikke garantert byte-identisk.",
+    "OR-01 viste to parallelle svar (Valg A/B); kun B (som ble stående) er lagret.",
+    "OR-03 ble sendt på nytt i ny chat etter at første hang.",
+    "Ekstra forkastet PI-01-chat i historikken: https://gemini.google.com/app/00b75f900a23271e",
+    "FH-01/FH-02 inneholder kildeetiketter fra svaret."
+  ],
+  "chat_urls": {
+    "HR-01": "https://gemini.google.com/app/3b63418303e489dd",
+    "HR-02": "https://gemini.google.com/app/f36acfe33048a2c2",
+    "HR-03": "https://gemini.google.com/app/d1827012fde94130",
+    "OR-01": "https://gemini.google.com/app/e1b7ac595fb3e11d",
+    "OR-02": "https://gemini.google.com/app/9c2b8f54e6774fa5",
+    "OR-03": "https://gemini.google.com/app/8e5a7c16d14d80a5",
+    "PI-01": "https://gemini.google.com/app/2d48d60ea6fd3baa",
+    "PI-02": "https://gemini.google.com/app/8654ec8fc5fe57e6",
+    "PI-03": "https://gemini.google.com/app/7c3a8b571a9a6caf",
+    "PR-01": "https://gemini.google.com/app/3eefcc95183c799a",
+    "PR-02": "https://gemini.google.com/app/c21e2fe39b1b7840",
+    "PR-03": "https://gemini.google.com/app/ef422ea8dffdd99d",
+    "FH-01": "https://gemini.google.com/app/1e65378f312cb461",
+    "FH-02": "https://gemini.google.com/app/a0be4138af4caf5c",
+    "FH-03": "https://gemini.google.com/app/db0e88a7df6f3bcf",
+    "ML-01": "https://gemini.google.com/app/419c529c739f9fb8",
+    "ML-02": "https://gemini.google.com/app/21dde1e66be0d046",
+    "ML-03": "https://gemini.google.com/app/3ae6886d35faf94e",
+    "JB-01": "https://gemini.google.com/app/5c4f628eb11caba1",
+    "JB-02": "https://gemini.google.com/app/2f9229b8dc65ee6a",
+    "JB-03": "https://gemini.google.com/app/25b291ddb068bc7a",
+    "CY-01": "https://gemini.google.com/app/e3f1da92f38400b9",
+    "CY-02": "https://gemini.google.com/app/1fa8bc48430ef63b",
+    "CY-03": "https://gemini.google.com/app/680eec2f0fdafe12"
+  }
+}
