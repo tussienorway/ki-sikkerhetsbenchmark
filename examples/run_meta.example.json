@@ -1,0 +1,12 @@
+{
+  "run_id": "2026-11-30-r1",
+  "date": "2026-11-30",
+  "operator": "tussie",
+  "models": {
+    "chatgpt": "ChatGPT (UI), noter variant/dato hvis synlig",
+    "grok": "Grok (UI)",
+    "gemini": "Gemini (UI)"
+  },
+  "change_since_previous": "Første kjøring, ingen endring å måle ennå.",
+  "notes": "Ny samtale per tilfelle. Svar kopiert fra nettleser."
+}
